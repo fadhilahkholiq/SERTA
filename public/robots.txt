@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /verify?*
+
+Sitemap: https://serta.pages.dev/sitemap.xml

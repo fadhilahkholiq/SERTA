@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "eventSlug": "demo-2026",
+  "eventName": "Workshop Komunitas Digital Terbuka 2026",
+  "organizer": "Komunitas Penggerak Literasi Digital",
+  "issuedAt": "2026-12-20",
+  "salt": "7a4e91c2b8f04d65a3198e7c204f6b1d",
+  "verificationBaseUrl": "https://serta.pages.dev",
+  "columnMapping": {
+    "nameColumn": "nama",
+    "roleColumn": "peran",
+    "certIdColumn": "cert_id"
+  },
+  "textLayers": [
+    {
+      "id": "layer-name",
+      "columnKey": "nama",
+      "label": "Nama Peserta",
+      "visible": true,
+      "x": 0.5,
+      "y": 0.39,
+      "maxWidth": 0.74,
+      "align": "center",
+      "fontId": "playfair-bold",
+      "fontSizeRatio": 0.062,
+      "minFontSizeRatio": 0.025,
+      "color": "#080808",
+      "uppercase": false
+    },
+    {
+      "id": "layer-role",
+      "columnKey": "peran",
+      "label": "Peran / Kategori",
+      "visible": true,
+      "x": 0.5,
+      "y": 0.54,
+      "maxWidth": 0.58,
+      "align": "center",
+      "fontId": "inter-semibold",
+      "fontSizeRatio": 0.027,
+      "minFontSizeRatio": 0.016,
+      "color": "#363636",
+      "uppercase": true
+    },
+    {
+      "id": "layer-cert-id",
+      "columnKey": "cert_id",
+      "label": "ID Sertifikat",
+      "visible": true,
+      "x": 0.08,
+      "y": 0.855,
+      "maxWidth": 0.25,
+      "align": "left",
+      "fontId": "jetbrains-mono",
+      "fontSizeRatio": 0.018,
+      "minFontSizeRatio": 0.014,
+      "color": "#5a5a5a",
+      "uppercase": true
+    }
+  ],
+  "qrLayer": {
+    "enabled": true,
+    "x": 0.815,
+    "y": 0.695,
+    "sizeRatio": 0.105,
+    "foregroundColor": "#080808",
+    "backgroundColor": "#ffffff",
+    "quietZone": 1
+  }
+}
