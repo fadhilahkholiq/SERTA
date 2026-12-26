@@ -1,4 +1,4 @@
-# SERTA — Sertifikat Elektronik Ringkas, Terverifikasi, Aman
+# SERTA
 
 Generator sertifikat massal (PDF vektor & PNG) serta sistem verifikasi kode QR anti-pemalsuan yang berjalan **100% di browser (client-side)** tanpa server maupun penyimpanan data pribadi peserta.
 
